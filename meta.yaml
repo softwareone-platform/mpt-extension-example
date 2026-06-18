@@ -139,3 +139,10 @@ plugs:
     description: Add your extension plug
     socket: portal.commerce.assets.asset.actions
     href: /static/add/portal.commerce.assets.asset.actions.js
+
+
+  - id: add-accounts-sellers-seller-action
+    name: Plug here
+    description: Add your extension plug
+    socket: portal.accounts.sellers.seller.actions
+    href: /static/add/portal.accounts.sellers.seller.actions.js
