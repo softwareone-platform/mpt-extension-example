@@ -1,3 +1,6 @@
+# DEPRECATED
+Use [MPT Extension Python Template](https://github.com/softwareone-platform/mpt-extension-python-template) instead.
+
 # SoftwareOne Marketplace Platform Extension Example
 
 This is a reference implementation demonstrating how to build a SoftwareOne Marketplace Platform extension. The example is designed to be **human-friendly** with clear documentation and **agent-friendly** with well-structured code and comprehensive docstrings to enable effective code generation and analysis.
